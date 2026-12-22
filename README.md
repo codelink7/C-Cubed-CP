@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 2 | 1 |
+| 3 | 1 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (2)
+- [Uncategorized](#uncategorized) (3)
 
 ---
 
@@ -22,6 +22,7 @@
 |---|---------|------------|----------|
 | 2304A | [Tired Knights](https://codeforces.com/contest/2304/problem/A) | Unrated | [C++17 (GCC 7-32)](https://github.com/codelink7/C-Cubed-CP/blob/HEAD/2304/A%20-%20Tired%20Knights/solution.cpp) |
 | 2304B | [The Last Piece](https://codeforces.com/contest/2304/problem/B) | Unrated | [C++17 (GCC 7-32)](https://github.com/codelink7/C-Cubed-CP/blob/HEAD/2304/B%20-%20The%20Last%20Piece/solution.cpp) |
+| 2304C | [Minimum Difference](https://codeforces.com/contest/2304/problem/C) | Unrated | [C++17 (GCC 7-32)](https://github.com/codelink7/C-Cubed-CP/blob/HEAD/2304/C%20-%20Minimum%20Difference/solution.cpp) |
 
 ---
 
