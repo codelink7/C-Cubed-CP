@@ -8,14 +8,14 @@ void solve(){
     int x,y;
     cin>>x>>y;
  
-    int gres;
+    int ans;
  
     if(x==1 || x==nrw || y==1 || y==m)
-        gres=1;
+        ans=1;
     else
-        gres=(nrw*m)%2==0;
+        ans=(nrw*m)%2==0;
  
-    if(gres) cout<<"Alice
+    if(ans) cout<<"Alice
 ";
     else cout<<"Bob
 ";
@@ -28,7 +28,5 @@ int main(){
     int t;
     cin>>t;
  
-    while(t--){
-        solve();
-    }
+    while(t--) solve();
 }
